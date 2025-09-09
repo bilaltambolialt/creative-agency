@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creative-First Marketing Agency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- floating doodles -->
+    <div class="doodle" style="top:10%; left:6%;">✏️</div>
+    <div class="doodle" style="top:22%; right:8%;">📝</div>
+    <div class="doodle" style="top:45%; left:12%;">✨</div>
+    <div class="doodle" style="bottom:18%; right:14%;">🎨</div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">SketchLab</div>
+            <button class="menu-btn" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#clients">Clients</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-media">
+            <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Sketchy creative workspace with doodles" class="hero-img" />
+        </div>
+        <div class="sticky-note">
+            <h1>We sketch, scribble, and brainstorm to bring brands alive ✏️</h1>
+            <p>We're a creative-first marketing agency that thinks outside the lines. Just like your notebook sketches, our process is spontaneous, fun, and packed with ideas!</p>
+        </div>
+        <div class="pins">📌📌</div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>What we do</h2>
+        <p>Crafting unique brand identities with a creative spark.</p>
+        <div class="cards">
+            <div class="card">Smart campaigns, SEO, and ads that get noticed.</div>
+            <div class="card">Blogs, visuals, and videos that engage your audience.</div>
+            <div class="card">Minimal, responsive websites with personality.</div>
+            <div class="card">Doodles, sketches, and animations that stand out.</div>
+            <div class="card">Creative roadmaps to build and scale your brand.</div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team">
+        <h2>Team</h2>
+        <div class="team-grid">
+            <div class="member">
+                <img src="images/hh1.jpg" alt="Creative Director" />
+                <div class="member-info">
+                    <h3>Creative Director</h3>
+                    <p>Leads our creative vision</p>
+                </div>
+            </div>
+            <div class="member">
+                <img src="images/hh3.jpg" alt="Brand Strategist" />
+                <div class="member-info">
+                    <h3>Brand Strategist</h3>
+                    <p>Develops brand stories</p>
+                </div>
+            </div>
+            <div class="member">
+                <img src="images/hh4.jpg" alt="UX Designer" />
+                <div class="member-info">
+                    <h3>UX Designer</h3>
+                    <p>Creates intuitive experiences</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Clients -->
+<!-- Clients -->
+<section id="clients">
+    <h2>Clients</h2>
+    <p>They trust our scribbles and strategy.</p>
+    <div class="clients-grid">
+        <div class="client">
+            <div class="client-img-container">
+                <img src="images/client1.png" alt="Notebook Co. Logo" onerror="this.src='https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'" />
+            </div>
+            <div class="client-info">
+                <h3>Notebook Co.</h3>
+                <p>"They boosted our online presence!"</p>
+            </div>
+        </div>
+        <div class="client">
+            <div class="client-img-container">
+                <img src="images/client2.png" alt="Doodle Inc. Logo" onerror="this.src='https://images.unsplash.com/photo-1560472355-536de3962603?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'" />
+            </div>
+            <div class="client-info">
+                <h3>Doodle Inc.</h3>
+                <p>"Creative minds, great results."</p>
+            </div>
+        </div>
+        <div class="client">
+            <div class="client-img-container">
+                <img src="images/client3.png" alt="Sketch Studio Logo" onerror="this.src='https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'" />
+            </div>
+            <div class="client-info">
+                <h3>Sketch Studio</h3>
+                <p>"Fun team to work with!"</p>
+            </div>
+        </div>
+        <div class="client">
+            <div class="client-img-container">
+                <img src="images/client4.png" alt="Paper and Ink Logo" onerror="this.src='https://images.unsplash.com/photo-1606857521015-7f9fcf423740?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'" />
+            </div>
+            <div class="client-info">
+                <h3>Paper & Ink</h3>
+                <p>"They think outside the notebook."</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Fun -->
+    <section id="fun">
+        <h2>Playground</h2>
+        <p>Drag, hover, and scribble! Creativity has no rules.</p>
+        <canvas id="scribbleCanvas" width="700" height="300"></canvas>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Name" required />
+            <input type="email" placeholder="Email" required />
+            <textarea rows="5" placeholder="Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <div>© 2025 SketchLab</div>
+        <div class="socials">
+            <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" /></a>
+            <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter" /></a>
+            <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp" /></a>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top with label cover -->
+    <button id="scrollTopBtn" aria-label="Scroll to Top">
+        <span class="scroll-label">Scroll to Top</span>
+    </button>
+</body>
+</html>
